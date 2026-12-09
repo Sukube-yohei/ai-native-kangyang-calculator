@@ -1,0 +1,112 @@
+{
+  "city": "南通",
+  "population": 7673400,
+  "population_note": "2025年末常住人口约767.34万，按GDP/人均GDP反推（每日经济新闻2026-05-31）",
+  "age60_share": 0.3,
+  "age60_note": "七普60+ 231.87万，占30.01%；2024户籍60+ 266.8万，占36.33%。本测算用常住30%保守值",
+  "severe_rate": 0.02,
+  "severe_note": "七普生活不能自理老人占60+ 2.34%；按2.0%保守测算",
+  "package_price": 1000,
+  "package_hours": 16,
+  "package_note": "每周2次×2小时=16小时/月，含AI监测、家属端、30分钟应急",
+  "caregiver_hourly": 26,
+  "caregiver_monthly": 4500,
+  "caregiver_fte_hours": 176,
+  "supervisor_salary": 7000,
+  "supervisor_span": 12,
+  "travel_per_visit": 15,
+  "visits_per_month": 8,
+  "admin_per_client": 100,
+  "cac_per_client": 50,
+  "insurance_per_client": 20,
+  "ltci_monthly": 800,
+  "penetrations": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "county_population": 500000,
+  "county_age60_share": 0.25,
+  "county_severe_rate": 0.02,
+  "county_penetration": 0.1,
+  "institutions": 318,
+  "beds": 55000,
+  "nursing_homes": 63,
+  "home_agencies": 203,
+  "ltci_insured": 7190000,
+  "ltci_receiving": 59000,
+  "sources": [
+    "南通市医保局2026-09-01提案答复：2025年底参保719万人，累计14万人享待遇，5.9万人在享，年最高减负2.52万；备案养老机构318家、床位5.5万张；护理院63家；居家上门机构203家",
+    "南通市统计局2025年统计公报：GDP 12801.5亿元，人均16.6万元",
+    "每日经济新闻2026-05-31：2025年末南通常住人口约767.34万；七普60+ 231.87万、占30.01%；2024户籍60+ 266.8万、占36.33%",
+    "民政部/第五次中国城乡老年人生活状况抽样调查：全国失能老人约3500万、占11.6%；重度失能约600万（七普2.34%测算）"
+  ],
+  "assumptions": {
+    "常住人口": {
+      "value": "7,673,400",
+      "year": "2025",
+      "source": "南通统计公报 GDP/人均GDP 反推（每日经济新闻 2026-05-31）",
+      "confidence": "中"
+    },
+    "60+ 占比": {
+      "value": "30.0%",
+      "year": "2020 七普",
+      "source": "七普 60+ 231.87 万、占 30.01%；2024 户籍 36.33%",
+      "confidence": "中"
+    },
+    "重度失能率": {
+      "value": "2.0%",
+      "year": "2020 七普",
+      "source": "七普生活不能自理 2.34%，取保守 2.0%",
+      "confidence": "中"
+    },
+    "长护险参保": {
+      "value": "719 万人",
+      "year": "2025",
+      "source": "南通市医保局 2026-09-01 提案答复",
+      "confidence": "高"
+    },
+    "长护险在享": {
+      "value": "5.9 万人",
+      "year": "2025",
+      "source": "同上",
+      "confidence": "高"
+    },
+    "长护险支付": {
+      "value": "居家 8–15 元/天；机构 30–70 元/天",
+      "year": "2022 起",
+      "source": "通医保办发〔2022〕42 号",
+      "confidence": "高"
+    },
+    "护理员月薪": {
+      "value": "4,500 元",
+      "year": "2026",
+      "source": "南通护理员市场价假设（4,000–5,000 中位）",
+      "confidence": "中"
+    },
+    "1000 元包": {
+      "value": "16 小时/月 + AI 监测 + 家属端 + 应急",
+      "year": "假设",
+      "source": "按南通居家服务价格反推",
+      "confidence": "低"
+    },
+    "养老机构": {
+      "value": "318 家 / 5.5 万床",
+      "year": "2025",
+      "source": "南通市医保局 2026-09 答复",
+      "confidence": "高"
+    },
+    "护理院": {
+      "value": "63 家",
+      "year": "2025",
+      "source": "同上",
+      "confidence": "高"
+    },
+    "居家机构": {
+      "value": "203 家",
+      "year": "2025",
+      "source": "同上",
+      "confidence": "高"
+    }
+  }
+}
